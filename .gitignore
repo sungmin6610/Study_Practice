@@ -1,0 +1,31 @@
+# Visual Studio / .NET / C++
+.vs/
+bin/
+obj/
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+packages/
+*.user
+*.suo
+*.ipch
+*.pdb
+UpgradeLog*.htm
+
+# Python / Jupyter / PyInstaller
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# OS / Editor / Temp
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+.claude/
