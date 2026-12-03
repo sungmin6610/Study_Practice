@@ -1,0 +1,12 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Local databases & vector indices
+*.db
+data/index/
